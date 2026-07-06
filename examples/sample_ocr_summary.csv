@@ -1,0 +1,5 @@
+file_name,file_path,language,full_text,avg_confidence,line_count,status,error_message
+sample_ui_screenshot.png,examples/sample_ui_screenshot.png,es,"Patient ID
+Study Time
+Open Scan...
+Guardar",0.9325,4,success,

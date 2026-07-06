@@ -1,0 +1,1 @@
+"""Desktop recorder package."""

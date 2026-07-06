@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+hyy_venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Paddle / OCR model caches
+.home/
+.paddlex-cache/
+paddlex_cache/
+official_models/
+
+# Generated recorder assets
+desktop_recorder/recordings/
+desktop_recorder/generated/
+desktop_recorder/screenshot_runs/
+desktop_recorder/ui_constraint_runs/
+desktop_recorder/ocr_runs/
+desktop_recorder/outputs/
+
+# Generated LangTool assets
+langtool/output/
+langtool/outputs/
+langtool/temp_single_input/
+langtool/packages/
+langtool/picTest/
+
+# Local data and reports that may contain sensitive UI text
+*.log
+*.tmp
+*.bak
+*.bak_*
+*_reviewed.xlsx
+*_real.xlsx
+*_prod.xlsx
+*translation_table*.xlsx
+
+# Keep curated synthetic examples under version control.
+!examples/**

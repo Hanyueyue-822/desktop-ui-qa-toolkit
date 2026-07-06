@@ -1,0 +1,5 @@
+file_name,file_path,language,block_index,text,confidence,polygon
+sample_ui_screenshot.png,examples/sample_ui_screenshot.png,es,1,Patient ID,0.96,"80,82 | 174,82 | 174,104 | 80,104"
+sample_ui_screenshot.png,examples/sample_ui_screenshot.png,es,2,Study Time,0.94,"80,136 | 186,136 | 186,158 | 80,158"
+sample_ui_screenshot.png,examples/sample_ui_screenshot.png,es,3,Open Scan...,0.89,"80,238 | 214,238 | 214,260 | 80,260"
+sample_ui_screenshot.png,examples/sample_ui_screenshot.png,es,4,Guardar,0.94,"690,520 | 760,520 | 760,544 | 690,544"

@@ -1,0 +1,4 @@
+﻿pandas
+openpyxl
+paddleocr
+opencv-python-headless
